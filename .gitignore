@@ -1,0 +1,54 @@
+# Docker
+docker-compose.override.yml
+.docker/
+docker-data/
+volumes/
+db_data/
+*.log
+docker-compose.local.yml
+.dockerignore
+Dockerfile
+docker-compose.yml
+
+# README
+README.md
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# PHP
+vendor/
+composer.lock
+*.cache
+*.tmp
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
